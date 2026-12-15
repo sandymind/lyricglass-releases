@@ -18,6 +18,7 @@ Requires Windows 10 or 11.
 ## Features
 - **Finds lyrics automatically**, in this order: LRCLIB (synced) → NetEase (synced, strong for J/K/C-pop) → lyrics.ovh → Genius → AZLyrics → SongLyrics.
 - **YouTube uploads by label channels** (HYBE LABELS, 1theK, SMTOWN…): the artist and title are read from the video title, e.g. `ILLIT (아일릿) 'It's Me' Official MV`.
+- **Wrong lyrics?** **⋯ → Pilih lirik lain** lists every version found (LRCLIB, NetEase) with its language and first line; your pick is kept for that song. Lyrics in the title's language come first automatically: a K-pop MV with Hangul in its title gets the Korean lyrics, not the Japanese version.
 - **Offline cache**: every song is saved in `%APPDATA%\LyricGlass\lyrics` (one JSON file per song) and is never downloaded twice.
 - **Romanization** shown under each line, or instead of it:
   - Korean (Revised Romanization with sound rules)
