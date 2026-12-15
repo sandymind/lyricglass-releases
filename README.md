@@ -1,6 +1,6 @@
 # LyricGlass
 
-Synced, romanized song lyrics on a Windows 10 acrylic glass overlay. It follows the song playing in Spotify, YouTube (in any browser), YouTube Music, Apple Music and other players. Written in Rust: a single ~2.8 MB exe with no runtime, about 40 MB of RAM and near-zero CPU while idle.
+Synced, romanized song lyrics on a Windows 10 acrylic glass overlay. It follows the song playing in Spotify, YouTube (in any browser), YouTube Music, Apple Music, Winamp and other players. Written in Rust: a single ~2.8 MB exe with no runtime, about 40 MB of RAM and near-zero CPU while idle.
 
 Made by **Sandy Mind** · [sandymind.my.id](http://sandymind.my.id/) · Support development on [Saweria](https://saweria.co/sandymind) ☕ · Built with [Claude Code](https://claude.com/claude-code)
 
@@ -49,6 +49,8 @@ Requires Windows 10 or 11.
 | Middle-click | Play / pause |
 
 ## Notes
+Winamp (2.x–5.9 and WACUP) is read directly from its window, because it doesn't report to Windows' media controls; its title format should start with "Artist - Title" (the default).
+
 Lyrics are fetched from public lyric sites at the moment you play a song and are kept only on your PC. All lyrics belong to their respective authors and publishers.
 
 This repository only hosts the downloads and the update feed. Report problems in [Issues](https://github.com/sandymind/lyricglass-releases/issues).
