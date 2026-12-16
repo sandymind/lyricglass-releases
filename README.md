@@ -35,6 +35,16 @@ Requires Windows 10 or 11.
 - **Display settings** (⋯ → Tampilan): panel or 1–2 line bar mode, fullscreen (F11), number of lines (or automatic: the text grows with the window), animation speed, lyric color, karaoke highlight color, glass strength, and an optional Spotify-style player bar with album art.
 - Click-through lock, auto-hide when the music stops, tray icon.
 
+## LyricGlass Pro
+The free version keeps everything above except these, which need **LyricGlass Pro** (Rp 49.000, one-time payment, lifetime, 1 code for 2 PCs):
+- Spotify-style player bar with album art
+- Custom lyric and karaoke highlight colors
+- ⚡ Auto sync and the −0.5 / +0.5 timing buttons
+- Fullscreen (F11)
+- Searching with the artist/title from a YouTube video title (label channels)
+
+Buy it from **⋯ → Upgrade ke LyricGlass Pro** (paid through [Mayar](https://sandy-mind.myr.id/app/lyricglass-pro); the license code is emailed to you), paste the code and press **Aktifkan**. Pro then works offline. **Lepas lisensi** frees the PC so the code can be used on another one.
+
 ![Player bar](docs/player-bar.png)
 
 ## Controls
