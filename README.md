@@ -2,7 +2,7 @@
 
 Synced, romanized song lyrics on a Windows 10 acrylic glass overlay. It follows the song playing in Spotify, YouTube (in any browser), YouTube Music, Apple Music, Winamp and other players. Written in Rust: a single ~2.8 MB exe with no runtime, about 40 MB of RAM and near-zero CPU while idle.
 
-Made by **Sandy Mind** · [sandymind.my.id](http://sandymind.my.id/) · Support development on [Saweria](https://saweria.co/sandymind) ☕ · Built with [Claude Code](https://claude.com/claude-code)
+Made by **Sandy Mind** · [sandymind.my.id](http://sandymind.my.id/) · Support development on [Saweria](https://saweria.co/sandymind) ☕ or via QRIS (**⋯ → Dukung via QRIS** in the app) · Built with [Claude Code](https://claude.com/claude-code)
 
 ![LyricGlass](docs/screenshot.png)
 
